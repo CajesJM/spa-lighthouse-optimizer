@@ -1,5 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#000000"/>
-  <circle cx="32" cy="32" r="21" fill="none" stroke="#62adff" stroke-width="5" stroke-dasharray="21 7 9 7 9 7"/>
-  <circle cx="32" cy="32" r="7" fill="#62adff"/>
+  <defs>
+    <linearGradient id="sq-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ad8ff" />
+      <stop offset="28%" stop-color="#3ea7ff" />
+      <stop offset="72%" stop-color="#1162f6" />
+      <stop offset="100%" stop-color="#0932c9" />
+    </linearGradient>
+    <linearGradient id="sq-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="beam-left" x1="1" y1="0.5" x2="0" y2="0.4">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="beam-right" x1="0" y1="0.5" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="lantern-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="16" fill="url(#sq-bg)" />
+  <rect x="3" y="2.5" width="58" height="24" rx="13" fill="url(#sq-sheen)" />
+  <rect
+    x="0.75"
+    y="0.75"
+    width="62.5"
+    height="62.5"
+    rx="15.25"
+    fill="none"
+    stroke="rgba(255, 255, 255, 0.42)"
+    stroke-width="1.5"
+  />
+
+  <polygon points="29,18.5 4,10 4,28 29,23.5" fill="url(#beam-left)" />
+  <polygon points="35,18.5 60,10 60,28 35,23.5" fill="url(#beam-right)" />
+  <circle cx="32" cy="21" r="7" fill="url(#lantern-glow)" />
+
+  <circle cx="32" cy="9.5" r="1.5" fill="#ffffff" />
+  <path
+    d="M27 17C27 12.8 29.2 10.5 32 10.5C34.8 10.5 37 12.8 37 17Z"
+    fill="#ffffff"
+  />
+  <rect x="28" y="17.5" width="8" height="6.5" rx="1.2" fill="#ffffff" />
+  <rect x="25.5" y="24.5" width="13" height="2.8" rx="1.4" fill="#ffffff" />
+  <path d="M27.2 28.3H36.8L39.6 49.5H24.4Z" fill="#ffffff" />
+  <rect x="21.5" y="50" width="21" height="4" rx="2" fill="#ffffff" />
 </svg>
